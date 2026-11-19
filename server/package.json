@@ -1,0 +1,1 @@
+{"name":"research-repository-server","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"node --watch src/index.js","start":"node src/index.js","backup":"node src/backup-cli.js"},"dependencies":{"@supabase/supabase-js":"^2.49.1","dotenv":"^16.4.7","express":"^4.21.2","multer":"^1.4.5-lts.1"}}

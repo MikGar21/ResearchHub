@@ -1,0 +1,12 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+server/data/*.sqlite*
+.env
+
+.vercel/
+.env.*
+!.env.example
+!**/.env.example
+!client/.env.production.example
